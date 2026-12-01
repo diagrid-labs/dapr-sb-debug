@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> There is no replacement.
+
 # Dapr Pub/Sub Reliability Tester
 
 This project is a .NET Dapr application designed to test message delivery and resilience using Azure Service Bus. It acts as both a publisher (sending orders) and a subscriber (receiving orders), with features for controlled publishing concurrency and configurable deterministic message failures.
